@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Srinidhi Electronics 4All</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-bolt"></i>
+
+            <h2>Srinidhi<br>Electronics</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li class="active" data-page="dashboard">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li data-page="customers">
+                <i class="fa-solid fa-users"></i>
+                Customers
+            </li>
+
+            <li data-page="inventory">
+                <i class="fa-solid fa-boxes-stacked"></i>
+                Inventory
+            </li>
+
+            <li data-page="billing">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                Billing
+            </li>
+
+            <li data-page="khata">
+                <i class="fa-solid fa-wallet"></i>
+                Khata
+            </li>
+
+            <li data-page="suppliers">
+                <i class="fa-solid fa-truck"></i>
+                Suppliers
+            </li>
+
+            <li data-page="reports">
+                <i class="fa-solid fa-chart-line"></i>
+                Reports
+            </li>
+
+            <li data-page="settings">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main-content">
+
+        <!-- Topbar -->
+
+        <header class="topbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                type="text"
+                placeholder="Search...">
+
+            </div>
+
+            <div class="top-icons">
+
+                <button id="themeBtn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button>
+                    <i class="fa-solid fa-bell"></i>
+                </button>
+
+                <div class="profile">
+
+                    <i class="fa-solid fa-user-circle"></i>
+
+                    <span>Admin</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Dashboard -->
+
+        <section class="page active-page" id="dashboard">
+
+            <div class="welcome">
+
+                <h1>Welcome Back 👋</h1>
+
+                <p>Manage your shop efficiently.</p>
+
+            </div>
+
+            <!-- Cards -->
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h3>Total Customers</h3>
+
+                    <h2 id="customersCount">256</h2>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    <h3>Total Products</h3>
+
+                    <h2 id="productsCount">1245</h2>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                    <h3>Today's Sales</h3>
+
+                    <h2>₹18,650</h2>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    <h3>Pending Due</h3>
+
+                    <h2>₹12,300</h2>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom Grid -->
+
+            <div class="dashboard-grid">
+
+                <!-- Sales -->
+
+                <div class="panel">
+
+                    <h2>Sales Overview</h2>
+
+                    <div class="chart-placeholder">
+
+                        <i class="fa-solid fa-chart-column"></i>
+
+                        <p>Chart will appear here</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Activity -->
+
+                <div class="panel">
+
+                    <h2>Recent Activity</h2>
+
+                    <ul class="activity">
+
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            New Bill Generated
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Product Added
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Customer Added
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Payment Received
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Placeholder Pages -->
+
+        <section class="page" id="customers">
+            <h1>Customers</h1>
+        </section>
+
+        <section class="page" id="inventory">
+            <h1>Inventory</h1>
+        </section>
+
+        <section class="page" id="billing">
+            <h1>Billing</h1>
+        </section>
+
+        <section class="page" id="khata">
+            <h1>Khata</h1>
+        </section>
+
+        <section class="page" id="suppliers">
+            <h1>Suppliers</h1>
+        </section>
+
+        <section class="page" id="reports">
+            <h1>Reports</h1>
+        </section>
+
+        <section class="page" id="settings">
+            <h1>Settings</h1>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
