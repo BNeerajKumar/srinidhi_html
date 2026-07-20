@@ -1,0 +1,398 @@
+/* ===========================
+   GOOGLE FONT & RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b1120;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    display:flex;
+    width:100%;
+    height:100vh;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+    width:260px;
+    background:#141c2f;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:25px 18px;
+    box-shadow:4px 0 15px rgba(0,0,0,.3);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.logo i{
+    font-size:38px;
+    color:#7c5cff;
+}
+
+.logo h2{
+    font-size:21px;
+    line-height:28px;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+.menu li i{
+    width:22px;
+    text-align:center;
+}
+
+.menu li:hover{
+    background:#252f4a;
+    transform:translateX(6px);
+}
+
+.menu .active{
+    background:#6b5cff;
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+
+.main-content{
+    flex:1;
+    padding:25px;
+    overflow:auto;
+}
+
+/* ===========================
+   TOPBAR
+=========================== */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.search-box{
+    width:360px;
+    background:#1a2238;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 18px;
+    border-radius:12px;
+}
+
+.search-box i{
+    color:#9da7c4;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:none;
+    color:white;
+    font-size:15px;
+}
+
+.top-icons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.top-icons button{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#1a2238;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+    font-size:18px;
+}
+
+.top-icons button:hover{
+    background:#6b5cff;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:500;
+}
+
+.profile i{
+    font-size:35px;
+    color:#7c5cff;
+}
+
+/* ===========================
+   WELCOME
+=========================== */
+
+.welcome{
+    margin-bottom:30px;
+}
+
+.welcome h1{
+    font-size:34px;
+    margin-bottom:6px;
+}
+
+.welcome p{
+    color:#aab3cb;
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+    margin-bottom:35px;
+}
+
+.card{
+    background:#1a2238;
+    padding:25px;
+    border-radius:18px;
+    transition:.3s;
+    position:relative;
+    overflow:hidden;
+    cursor:pointer;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    width:150px;
+    height:150px;
+    background:rgba(124,92,255,.08);
+    border-radius:50%;
+    top:-70px;
+    right:-70px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 25px rgba(0,0,0,.35);
+}
+
+.card i{
+    font-size:34px;
+    color:#7c5cff;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#b9c3dd;
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.card h2{
+    font-size:30px;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:22px;
+}
+
+/* ===========================
+   PANEL
+=========================== */
+
+.panel{
+    background:#1a2238;
+    border-radius:18px;
+    padding:25px;
+}
+
+.panel h2{
+    margin-bottom:20px;
+}
+
+/* ===========================
+   CHART PLACEHOLDER
+=========================== */
+
+.chart-placeholder{
+    height:320px;
+    border:2px dashed #49516c;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.chart-placeholder i{
+    font-size:70px;
+    color:#7c5cff;
+    margin-bottom:18px;
+}
+
+.chart-placeholder p{
+    color:#9fa7c4;
+}
+
+/* ===========================
+   ACTIVITY
+=========================== */
+
+.activity{
+    list-style:none;
+}
+
+.activity li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:16px 0;
+    border-bottom:1px solid #2c3552;
+}
+
+.activity li:last-child{
+    border:none;
+}
+
+.activity i{
+    color:#34d399;
+}
+
+/* ===========================
+   PAGES
+=========================== */
+
+.page{
+    display:none;
+}
+
+.active-page{
+    display:block;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#6b5cff;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0b1120;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1200px){
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+.dashboard-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:900px){
+
+.sidebar{
+width:80px;
+}
+
+.logo h2{
+display:none;
+}
+
+.menu li{
+justify-content:center;
+}
+
+.menu li{
+font-size:0;
+}
+
+.menu li i{
+font-size:22px;
+}
+
+.search-box{
+width:220px;
+}
+
+}
+
+@media(max-width:700px){
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.topbar{
+flex-direction:column;
+gap:20px;
+align-items:flex-start;
+}
+
+.search-box{
+width:100%;
+}
+
+}
